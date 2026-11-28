@@ -1,0 +1,20 @@
+name: InstaSaver
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  InstaSaver:
+    type: application
+    platform: iOS
+    sources: [InstaSaver]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.instasaver
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: InstaSaver
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "다운로드한 영상을 사진 앱에 저장하기 위해 필요합니다."
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait"

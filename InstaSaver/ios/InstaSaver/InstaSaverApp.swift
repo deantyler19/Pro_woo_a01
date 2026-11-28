@@ -1,0 +1,8 @@
+import SwiftUI
+
+@main
+struct InstaSaverApp: App {
+    var body: some Scene {
+        WindowGroup { ContentView() }
+    }
+}

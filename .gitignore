@@ -20,3 +20,8 @@ xcuserdata/
 # CocoaPods / Carthage (사용 시)
 Pods/
 Carthage/Build/
+
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
